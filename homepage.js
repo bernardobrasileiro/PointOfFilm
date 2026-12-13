@@ -1,4 +1,4 @@
-document.addEventListener('DOMContentLoaded', () => {
+ document.addEventListener('DOMContentLoaded', () => {
   const hero = document.querySelector('.hero-cinema');
   const spotlights = document.querySelector('.spotlights');
   const revealItems = document.querySelectorAll('.reveal');
@@ -39,25 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
     spotlights.style.setProperty('--spot-y', `${y.toFixed(1)}%`);
   });
 
-  // 4. Onda animada nas poltronas ao passar o mouse
-  seats.forEach((seat, index) => {
-    seat.addEventListener('mouseenter', () => {
-      seats.forEach((other, i) => {
-        const distance = Math.abs(i - index);
-        if (distance <= 2) {
-          other.style.transform = `translateY(${-6 + distance * 2}px)`;
-        }
-      });
-    });
-
-    seat.addEventListener('mouseleave', () => {
-      seats.forEach((other) => {
-        other.style.transform = '';
-      });
-    });
-  });
-
-  // 5. Efeito de clique suave nos links do menu antes da navegação
+  // 4. Efeito de clique suave nos links do menu antes da navegação
   navLinks.forEach((link) => {
     link.addEventListener('click', () => {
       link.style.transform = 'scale(0.96)';
