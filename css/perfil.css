@@ -1,0 +1,169 @@
+:root {
+    --dark-ruby: #70000E;
+    --armor-wash: #030303;
+    --cultured-pearl: #F5F4F2;
+    --catacomb-walls: #DCD7D4;
+    --meteorite: #2C2929;
+    --creme-white: #C3B79D;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--meteorite);
+    color: var(--catacomb-walls);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+/*CABEÇALHO*/
+
+.topo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 10px;
+    padding: 20px;
+    border-bottom: solid 3px var(--dark-ruby);
+    background-color: var(--armor-wash);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.topo h1 {
+    font-size: 35px;
+    margin: 0;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.menu a {
+    font-size: 18px;
+    text-decoration: none;
+    color: var(--catacomb-walls);
+}
+
+.menu a :hover {
+    color: var(--creme-white);
+}
+
+.busca {
+    padding: 5px;
+    border: none;
+    border-radius: 20px;
+    background-color: var(--creme-white);
+    color: var(--armor-wash);
+}
+
+.busca::placeholder {
+    color: var(--meteorite);
+}
+
+/*MAIN*/
+
+main {
+    margin: 0 auto;
+    padding: 32px 16px 48px;
+}
+
+.perfil_usuario {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 24px;
+    padding: 20px;
+    background-color: var(--armor-wash);
+    border: solid 3px var(--dark-ruby);
+    border-radius: 10px;
+}
+
+.dados_usuario h1 {
+    margin: 0;
+    color: var(--cultured-pearl);
+}
+
+.estrelas {
+    color: var(--creme-white);
+    letter-spacing: 2px;
+}
+
+.nivel {
+    margin: 0;
+    padding: 6px 14px;
+    border: solid 1px var(--creme-white);
+    border-radius: 20px;
+    color: var(--creme-white);
+}
+
+.favoritos {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid var(--meteorite);
+}
+
+.favoritos label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 15px;
+}
+
+.favoritos select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid var(--creme-white);
+    border-radius: 10px;
+    background-color: var(--meteorite);
+    color: var(--cultured-pearl);
+    font: inherit;
+}
+
+main h2 {
+    display: inline-block;
+    margin: 40px 12px 16px 0;
+    color: var(--cultured-pearl);
+}
+
+main h3 {
+    display: inline-block;
+    margin: 0;
+    padding: 0 12px;
+    border-radius: 20px;
+    background-color: var(--dark-ruby);
+    color: var(--cultured-pearl);
+    font-size: 1rem;
+}
+
+.filmes_avaliados {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 20px;
+}
+
+.filme {
+    overflow: hidden;
+    border-radius: 10px;
+    background-color: var(--armor-wash);
+    text-align: center;
+}
+
+.filme img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+}
+
+.filme .estrelas {
+    padding: 8px;
+}
