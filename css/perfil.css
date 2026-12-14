@@ -40,7 +40,7 @@ body {
 
 .topo h1 {
     margin: 0;
-    font-size: 1.5rem;
+    font-size: 2rem;
     color: var(--cultured-pearl);
 }
 
@@ -67,18 +67,30 @@ body {
     color: var(--cultured-pearl);
 }
 
-.busca {
-    width: min(220px, 100%);
-    padding: 8px 16px;
-    border: none;
-    border-radius: 20px;
-    background-color: var(--creme-white);
-    color: var(--armor-wash);
-    font: inherit;
+.campo-busca {
+    position: relative;
+    display: flex;
+    align-items: center;
 }
 
-.busca::placeholder {
-    color: var(--meteorite);
+.busca {
+    padding: 10px 35px 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    outline: none;
+    background-color: var(--creme-white);
+}
+
+.icone-busca {
+    position: absolute;
+    right: 12px;
+    font-size: 20px;
+    color: #3e3e3e;
+    pointer-events: none;
+}
+
+::placeholder{
+    color:#3e3e3e;
 }
 
 a:focus-visible,
