@@ -1,0 +1,233 @@
+@charset "UTF-8";
+@import url("perfil.css");
+
+.cartão {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 12px 28px;
+    padding: 24px;
+    background-color: var(--armor-wash);
+    border-radius: var(--raio);
+}
+
+.capa {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-radius: var(--raio);
+}
+
+.genero {
+    grid-column: 1;
+    margin: 0;
+    text-align: center;
+    color: var(--creme-white);
+}
+
+.cartão form {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: flex-start;
+    align-items: center;
+    gap: 10px 8px;
+}
+
+.cabecalho,
+form input[type="text"],
+form label[for=""],
+form p {
+    width: 100%;
+}
+
+.nome_filme {
+    margin: 0;
+    color: var(--cultured-pearl);
+    font-size: 1.8rem;
+    line-height: 1.2;
+}
+
+.cabecalho .estrelas {
+    font-size: 1.4rem;
+}
+
+form input[type="text"] {
+    padding: 12px 14px;
+    border: 1px solid var(--creme-white);
+    border-radius: var(--raio);
+    background-color: var(--meteorite);
+    color: var(--cultured-pearl);
+    font: inherit;
+}
+
+form input::placeholder {
+    color: var(--catacomb-walls);
+}
+
+form label[for=""],
+form p {
+    margin: 8px 0 0;
+    color: var(--creme-white);
+}
+
+form input[type="radio"] {
+    margin: 0;
+    accent-color: var(--creme-white);
+}
+
+form input[type="radio"] + label {
+    margin-right: 12px;
+}
+
+form button {
+    min-width: 44px;
+    min-height: 44px;
+    padding: 8px 20px;
+    border: 1px solid var(--creme-white);
+    border-radius: 22px;
+    background-color: transparent;
+    color: var(--cultured-pearl);
+    font: inherit;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: var(--meteorite);
+}
+
+form button:focus-visible {
+    outline: 2px solid var(--cultured-pearl);
+    outline-offset: 2px;
+}
+
+button img:not([src=""]) {
+    width: 20px;
+    height: 20px;
+}
+
+form p + button:has(img[src=""])::after {
+    content: "👍";
+}
+
+form p + button + button:has(img[src=""])::after {
+    content: "👎";
+}
+
+form input + button + button {
+    border-color: var(--dark-ruby);
+    background-color: var(--dark-ruby);
+}
+
+form input + button + button:hover {
+    background-color: #8f0012;
+}
+
+form input + button + button + button {
+    margin-left: auto;
+    border-color: transparent;
+    background-color: transparent;
+    color: var(--catacomb-walls);
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: 24px;
+    padding: 32px 16px 24px;
+    background-color: var(--armor-wash);
+    border-top: 3px solid var(--dark-ruby);
+    border-radius: var(--raio) var(--raio) 0 0;
+    text-align: center;
+}
+
+.seats-row {
+    display: flex;
+    justify-content: center;
+    gap: clamp(8px, 2vw, 20px);
+    max-width: 600px;
+    margin: 0 auto 24px;
+}
+
+.seat {
+    position: relative;
+    flex: 0 1 44px;
+    height: 42px;
+    border-radius: 14px 14px 4px 4px;
+    background-color: var(--dark-ruby);
+}
+
+.seat::after {
+    content: "";
+    position: absolute;
+    right: -3px;
+    bottom: -8px;
+    left: -3px;
+    height: 14px;
+    border-top: 2px solid var(--armor-wash);
+    border-radius: 6px;
+    background-color: var(--dark-ruby);
+}
+
+.footer-content p {
+    max-width: 55ch;
+    margin: 0 auto 8px;
+}
+
+.footer-content .brand-name {
+    color: var(--cultured-pearl);
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+.footer-content .footer-note {
+    color: var(--creme-white);
+    font-style: italic;
+}
+
+.footer-content .copyright {
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--meteorite);
+    font-size: 0.85rem;
+}
+
+.footer-content .developers {
+    font-size: 0.85rem;
+}
+
+.btn-voltar {
+    background-color: var(--dark-ruby);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    font-size: 25px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.btn-voltar:hover {
+    opacity: 0.6;
+}
+
+@media (max-width: 600px) {
+    .cartão {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+    }
+
+    .capa {
+        max-width: 200px;
+        justify-self: center;
+    }
+
+    .cartão form {
+        grid-column: 1;
+        grid-row: auto;
+    }
+}

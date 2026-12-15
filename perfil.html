@@ -4,157 +4,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="css/perfil.css">
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon">
+    <title>PointOfFilm</title>
 </head>
 
 <body>
-
     <header class="topo">
-        <a href="index.html" class="marca">
-            <img src="" alt="" class="logo">
-            nome do site
-        </a>
-
-
+        <h1>PointOfFilm</h1>
         <nav class="menu">
-            <a href="inicio.html" class="inicio">início</a>
-            <a class="perfil">perfil</a>
-            <a href="avaliacao.html" class="avaliacao">avaliação</a>
-            <a href="amigos.html" class="amigos">amigos</a>
-            <a href="review.html" class="review">review</a>
+            <a href="index.html" class="inicio">Início</a>
+            <a class="perfil">Perfil</a>
+            <a href="catalogo.html" class="catalogo.html">Catálogo</a>
+            <a href="amigos.html" class="amigos">Amigos</a>
+            <a href="review.html" class="review">Review</a>
         </nav>
-
-        <input type="search" class="busca" aria-label="Buscar" placeholder="buscar">
+        <div class="campo-busca">
+            <input type="search" class="busca" aria-label="Buscar" placeholder="Buscar">
+            <span class="icone-busca">🔍︎</span>
+        </div>
     </header>
 
     <main>
-
-        <!-- Perfil usuario -->
-
         <section class="perfil_usuario">
-
-            <img src="" alt="Foto do usuário" class="foto_perfil">
-
+            <img src="https://i.pinimg.com/736x/3e/1a/2a/3e1a2abd12c47ac4dbec6ef0309ca04e.jpg" alt="Foto do usuário"
+                class="foto_perfil">
             <div class="dados_usuario">
-                <h1>User007</h1>
-                <div class="estrelas"> ★★★☆☆ </div>
-                <div class="descricao">descrição</div>
+                <h1>JoaoGabrielGG</h1>
+                <div class="estrelas"> ★★★★☆ </div>
+                <div class="descricao">Gosto de classicos da cinematografia e também de animação!</div>
             </div>
-
-            <p class="nivel">nível do usuário</p>
-
+            <p class="nivel">Nível: 3</p>
             <div class="favoritos">
                 <label>
-                    gênero favorito
+                    Gênero favorito
                     <select name="genero">
-                        <option value="">selecione</option>
-                        <option>Diversificado</option>
-                        <option>Ação</option>
+                        <option value="">Selecione</option>
                         <option>Comédia</option>
                         <option>Drama</option>
-                        <option>Terror</option>
                         <option>Ficção científica</option>
                         <option>Animação</option>
+                        <option>Fantasia</option>
                     </select>
                 </label>
-
                 <label>
-                    filme favorito
+                    Filme favorito
                     <select name="filme">
-                        <option value="">selecione</option>
-                        <option>Vingadores: Ultimato</option>
-                        <option>Avatar</option>
-                        <option>Titanic</option>
+                        <option value="">Selecione</option>
+                        <option>Maze Runner</option>
                         <option>O Senhor dos Anéis: O Retorno do Rei</option>
-                        <option>Interestelar</option>
-                        <option>O Poderoso Chefão</option>
+                        <option>Harry Potter</option>
+                        <option>E.T. - O Extraterrestre</option>
+                        <option>10 Coisas que Eu Odeio em Você</option>
+                        <option>A Noiva Cadáver</option>
+                        <option>Frozen</option>
+                        <option>Percy Jackson</option>
+                        <option>1984</option>
                     </select>
                 </label>
-
                 <label>
-                    diretor favorito
+                    Diretor favorito
                     <select name="diretor">
-                        <option value="">selecione</option>
-                        <option>Tim Burton</option>
+                        <option value="">Selecione</option>
+                        <option>Wes Ball</option>
+                        <option>Peter Jackson</option>
+                        <option>Chris Columbus</option>
                         <option>Steven Spielberg</option>
-                        <option>Christopher Nolan</option>
-                        <option>Quentin Tarantino</option>
-                        <option>James Cameron</option>
-                        <option>Martin Scorsese</option>
+                        <option>Gil Junger</option>
+                        <option>Tim Burton</option>
+                        <option>Chris Buck</option>
+                        <option>Michael Radford</option>
                     </select>
                 </label>
             </div>
         </section>
-
         </section>
-
-        <hr>
-
-        <!-- Filmes avaliados -->
-
         <section class="avaliacoes"></section>
-        <h2>avaliações</h2>
+        <h2>Avaliações</h2>
         <h3>13</h3>
-
         <div class="filmes_avaliados">
-
-            <div class="filme">
+            <div class="filme" data-genero="Ficção científica" data-filme="Maze Runner" data-diretor="Wes Ball">
                 <img src="https://i.pinimg.com/736x/ab/5e/47/ab5e471b2a07b1a263cbb96c865b880f.jpg"
                     alt="Pôster do filme 1">
                 <div class="estrelas"> ★★☆☆☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Fantasia" data-filme="O Senhor dos Anéis: O Retorno do Rei" data-diretor="Peter Jackson">
                 <img src="https://i.pinimg.com/736x/a9/6a/00/a96a002732d97f46655bb7ed7a616db5.jpg"
                     alt="Pôster do filme 2">
                 <div class="estrelas"> ★★★★☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Fantasia" data-filme="Harry Potter" data-diretor="Chris Columbus">
                 <img src="https://i.pinimg.com/736x/1a/a0/3a/1aa03ab10616270ddd7be460f1028e72.jpg"
                     alt="Pôster do filme 3">
                 <div class="estrelas"> ★★★☆☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Ficção científica" data-filme="E.T. - O Extraterrestre"
+                data-diretor="Steven Spielberg">
                 <img src="https://i.pinimg.com/1200x/fb/70/93/fb7093befe09cfb3cb19069c90f3ca83.jpg"
                     alt="Pôster do filme 4">
                 <div class="estrelas"> ★★★★★ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Comédia" data-filme="10 Coisas que Eu Odeio em Você"
+                data-diretor="Gil Junger">
                 <img src="https://i.pinimg.com/1200x/b0/9c/c9/b09cc9d5b7c0ceadf417c4cecd7e1915.jpg"
                     alt="Pôster do filme 5">
                 <div class="estrelas"> ★★★☆☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Animação" data-filme="A Noiva Cadáver" data-diretor="Tim Burton">
                 <img src="https://i.pinimg.com/1200x/24/7c/6c/247c6ca9dff42b70562e680eae8aaf23.jpg"
                     alt="Pôster do filme 6">
                 <div class="estrelas"> ★★★☆☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Animação" data-filme="Frozen" data-diretor="Chris Buck">
                 <img src="https://i.pinimg.com/736x/91/c4/a8/91c4a8c94060df5053e3868c757403cc.jpg"
                     alt="Pôster do filme 7">
                 <div class="estrelas"> ★★☆☆☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Fantasia" data-filme="Percy Jackson" data-diretor="Chris Columbus">
                 <img src="https://i.pinimg.com/736x/8e/96/0c/8e960ce777165546b8e081b56e2206ba.jpg"
                     alt="Pôster do filme 8">
                 <div class="estrelas"> ★☆☆☆☆ </div>
             </div>
-
-            <div class="filme">
+            <div class="filme" data-genero="Drama" data-filme="1984" data-diretor="Michael Radford">
                 <img src="https://i.ebayimg.com/images/g/WCcAAOSwviFbvEEm/s-l1600.jpg" alt="Pôster do filme 9">
                 <div class="estrelas"> ★★★☆☆ </div>
             </div>
-
         </div>
-
     </main>
 
+    <footer>
+        <div class="seats-row" aria-hidden="true">
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+        </div>
+        <div class="footer-content">
+            <p class="brand-name">PointOfFilm</p>
+            <p class="footer-note">
+                Luzes apagadas, opiniões acesas.
+                Inspirado na magia do cinema clássico.
+            </p>
+            <p class="copyright">
+                &copy; 2026 PointOfFilm. Todos os direitos reservados.
+            </p>
+            <p class="developers">
+                Desenvolvido por: Bernardo Brasileiro,
+                Denilson Santos, Juan Farias e Márcia Vitória.
+            </p>
+        </div>
+    </footer>
+    <script src="js/perfil.js"></script>
 </body>
-
 </html>
