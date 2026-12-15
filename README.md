@@ -45,7 +45,7 @@ O projeto foi desenvolvido em equipe pelos seguintes integrantes:
 
 ## **Acesso ao site**
 
-- **GitHub Pages:**
+- **GitHub Pages:** https://bernardobrasileiro.github.io/PointOfFilm/
 
 - **Baixar pelo GitHub:**
 Acesse o repositório.
